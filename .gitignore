@@ -1,0 +1,20 @@
+# Root ignores
+node_modules/
+dist/
+.env
+.vscode/
+.idea/
+
+# Backend ignores
+backend/venv/
+backend/__pycache__/
+backend/*.db
+backend/.env
+
+# Frontend ignores
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
